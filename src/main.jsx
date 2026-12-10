@@ -9,7 +9,7 @@ import App from "./App.jsx";
 // React will update page whenever the state changes.
 ReactDOM.createRoot(document.getElementById("root")).render(
   /* used so any components can use routing to find different pages */
-  <BrowserRouter>
+  <BrowserRouter basename={import.meta.env.BASE_URL}>
     <App />
   </BrowserRouter>,
 );

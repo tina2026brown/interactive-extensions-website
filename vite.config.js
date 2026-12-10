@@ -4,5 +4,5 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: '/interactive-extensions-website/',
+base: process.env.GITHUB_ACTIONS ? '/interactive-extensions-website/' : '/',
 })
