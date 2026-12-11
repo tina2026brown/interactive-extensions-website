@@ -6,7 +6,7 @@ import { BrowserRouter } from "react-router-dom";
 import App from "./App.jsx";
 
 // finds empty element like div and puts the components inside.
-// React will update page whenever the state changes.
+// React will update page whenever the state switches.
 ReactDOM.createRoot(document.getElementById("root")).render(
   /* used so any components can use routing to find different pages */
   <BrowserRouter basename={import.meta.env.BASE_URL}>
